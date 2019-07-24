@@ -18,7 +18,7 @@
 
 ## Sprint Schedule (2-days)
 
-* Sprint planning
+* Sprint planning session
 
 * Sprint retro
 
@@ -31,7 +31,7 @@
 3. Create branch for new application feature 
 4. Test Driven Development(TDD) programming using Red-Green-Refactor process
 5. Once ticket is complete, create Git Pull Request and perform code review process with reviewer(s)
-6. Once code review is satisfactorily complete
+6. Once code review is satisfactorily complete:
 * Close Pull Request and merge branch to master
 * Move ticket (Trello board) to 'deployed'
 * Check TravisCI validation is complete and Application is auto-deployed to Heroku
