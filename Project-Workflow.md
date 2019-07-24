@@ -1,5 +1,3 @@
-# Project Workflow and ways of working
-
 ## Project Schedule
 
 * 08/07/19 - Project start date              
